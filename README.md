@@ -1,69 +1,73 @@
-# Alauddinshamim1
-My GitHub profile README
-Hi 👋 I'm Shamim
+# Hi 👋 I'm Shamim
 
-🎓 Computer Science & Engineering Student (6th Semester)
-📊 Current CGPA: 3.858
-💻 Aspiring Software Engineer | Digital Marketing Enthusiast
+🎓 CSE Student (6th Semester)
+📊 CGPA: 3.858
+💻 Aspiring Software Engineer & Digital Marketing Learner
 
-🚀 About Me
+---
 
-I am a CSE student passionate about software development, problem-solving, and continuous learning. Alongside my academic studies, I actively explore digital marketing, content management, and modern AI tools.
+## 🚀 About Me
 
-💻 Technical Skills
-Programming
-C
-C++
-Python
-Java (OOP)
-Computer Science
-Data Structures & Algorithms
-Database Management Systems (DBMS)
-Operating Systems
-Computer Networks
-Computer Architecture
-Microprocessor & Microcontroller
-Digital Logic Design
-Software Development
-Digital Image Processing
-Numerical Methods
-Web Development
-HTML
-CSS
-📊 Digital & Professional Skills
-Digital Marketing
-YouTube Channel Management
-Ad Creation & Campaign Management
-Email Marketing
-Prompt Engineering
-Canva Design
-CapCut Video Editing
-Microsoft Excel
-Microsoft PowerPoint
-Microsoft Word
-🌍 Languages
-🇧🇩 Bangla (Native)
-🇬🇧 English (Fluent Speaking & Writing)
-🇮🇳 Hindi (Conversational)
-📚 Academic Knowledge
-Mathematics
-Calculus
-Probability & Statistics
-Communication Engineering
-Financial & Managerial Accounting
-Economics
-Industrial Management
-Media & Information Technology Law
-🏆 Projects
-Algorithm Visualization System
-Home Management System
-Face Recognition Project
-⚡ Additional Information
-Typing Speed: 60 WPM
-Strong Presentation & Communication Skills
-Continuous Learner and Problem Solver
-🌐 Connect With Me
+I am a Computer Science & Engineering student passionate about programming, problem-solving, and continuous learning. Alongside my academic studies, I actively explore digital marketing and modern technology.
+
+---
+
+## 💻 Technical Skills
+
+* C
+* C++
+* Python
+* Java (OOP)
+* Data Structures & Algorithms
+* Database Management Systems (DBMS)
+* Operating Systems
+* Computer Networks
+* HTML & CSS
+
+---
+
+## 📊 Digital & Professional Skills
+
+* Digital Marketing
+* YouTube Channel Management
+* Email Marketing
+* Prompt Engineering
+* Canva Design
+* Microsoft Excel
+* Microsoft PowerPoint
+* Microsoft Word
+* CapCut Video Editing
+
+---
+
+## 🏆 Projects
+
+* Algorithm Visualization System
+* Home Management System
+* Face Recognition Project
+
+---
+
+## 🌍 Languages
+
+* Bangla (Native)
+* English (Fluent)
+* Hindi (Conversational)
+
+---
+
+## 🎯 Current Goals
+
+* Improve Problem Solving Skills
+* Master Data Structures & Algorithms
+* Build Real-World Software Projects
+* Grow as a Software Engineer
+
+---
+
+## 🌐 Connect With Me
 
 LinkedIn: https://www.linkedin.com/in/md-summy-550739327/
 
-⭐ "Consistency, curiosity, and continuous learning drive my growth."
+⭐ Learning something new every day.
+
