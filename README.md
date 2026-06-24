@@ -1,46 +1,76 @@
 # Hi 👋 I'm Shamim
 
-🎓 CSE Student (6th Semester)
-📊 CGPA: 3.858
-💻 Aspiring Software Engineer & Digital Marketing Learner
+🎓 Computer Science & Engineering (CSE) Student | 6th Semester
+📊 Current CGPA: 3.858
+💻 Aspiring Software Engineer | Digital Marketing Enthusiast
 
 ---
 
 ## 🚀 About Me
 
-I am a Computer Science & Engineering student passionate about programming, problem-solving, and continuous learning. Alongside my academic studies, I actively explore digital marketing and modern technology.
+I am a Computer Science & Engineering student passionate about programming, problem-solving, software development, and continuous learning. Alongside my technical studies, I actively explore digital marketing, content management, and modern AI tools.
 
 ---
 
-## 💻 Technical Skills
+## 💻 Programming & Development
 
 * C
 * C++
 * Python
 * Java (OOP)
-* Data Structures & Algorithms
+* HTML
+* CSS
+* Data Structures & Algorithms (DSA)
+* Software Development
+
+---
+
+## 🖥️ Computer Science Knowledge
+
 * Database Management Systems (DBMS)
 * Operating Systems
 * Computer Networks
-* HTML & CSS
+* Computer Architecture
+* Digital Logic Design
+* Microprocessor & Microcontroller
+* Digital Image Processing
+* Numerical Methods
+* Discrete Mathematics
+* Communication Engineering
 
 ---
 
-## 📊 Digital & Professional Skills
+## 📊 Mathematics & Analytical Skills
+
+* Mathematics(All intermidiate)
+* Calculus & Integration
+* Probability & Statistics
+
+---
+
+## 🎨 Digital & Professional Skills
 
 * Digital Marketing
-* YouTube Channel Management
-* Email Marketing
+
+  * YouTube Channel Management
+  * Ad Creation & Campaign Management
+  * Email Marketing
+
 * Prompt Engineering
+
 * Canva Design
-* Microsoft Excel
-* Microsoft PowerPoint
-* Microsoft Word
+
 * CapCut Video Editing
+
+### Microsoft Office
+
+* Microsoft Word
+* Microsoft PowerPoint
+* Microsoft Excel (Basic)
 
 ---
 
-## 🏆 Projects
+## 🏆 Academic & Personal Projects
 
 * Algorithm Visualization System
 * Home Management System
@@ -51,23 +81,37 @@ I am a Computer Science & Engineering student passionate about programming, prob
 ## 🌍 Languages
 
 * Bangla (Native)
-* English (Fluent)
+* English (Fluent Speaking & Writing)
 * Hindi (Conversational)
+
+---
+
+## ⚡ Additional Information
+
+* Typing Speed: 60 WPM
+* Strong Presentation Skills
+* Continuous Learner
+* Teamwork & Communication Skills
 
 ---
 
 ## 🎯 Current Goals
 
-* Improve Problem Solving Skills
 * Master Data Structures & Algorithms
 * Build Real-World Software Projects
+* Strengthen Problem-Solving Skills
 * Grow as a Software Engineer
+* Expand Digital Marketing Expertise
 
 ---
 
 ## 🌐 Connect With Me
 
-LinkedIn: https://www.linkedin.com/in/md-summy-550739327/
+LinkedIn:
+[www.linkedin.com/in/md-summy-550739327](http://www.linkedin.com/in/md-summy-550739327)
 
-⭐ Learning something new every day.
+---
+
+⭐ “Success is built through consistency, learning, and continuous improvement.”
+
 
